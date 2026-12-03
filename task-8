@@ -1,0 +1,11 @@
+Titanic-Data-Visualization/
+│
+├── README.md
+├── data_visualization.py
+│
+└── charts/
+    ├── bar_chart.png
+    ├── histogram.png
+    ├── box_plot.png
+    ├── scatter_plot.png
+    └── heatmap.png
